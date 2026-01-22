@@ -1,0 +1,506 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Spotify web</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="utility.css">
+</head>
+
+<body>
+    <div class="container flex bg-black">
+        <div class="left  bg-black">
+            <div class="close">
+                <img src="close.svg" width="21px" class="closel invert" alt="">
+
+            </div>
+            <div class="homeBox bg-grey rounded m-1 p-1">
+
+                <img class="invert hLogo" src="logo.svg" alt="">
+
+
+                <ul>
+
+                    <li><img class="invert" src="homeIcon.svg" class="">
+                        <span style="color: white;">Home</span>
+                    </li>
+                    <li id="search"><img src="search.svg" class=" invert" alt=""> <span><b>Search</b></span></li>
+                </ul>
+
+            </div>
+            <div class="liberaryBox bg-grey rounded m-1 p-1 flex ">
+                <div class="topText">
+                    <div class="heading flex g-1">
+                        <img src="l_logo.svg" class="invert w-1 " alt="">
+
+                        <h3>Your liberary</h3>
+                    </div>
+                    <div class="playlist invert ">
+                        <img src="playlist.svg" class="p_img ">
+                    </div>
+
+                </div>
+
+                <div class="songlist">
+
+                    <ul>
+                        <!-- <li>
+                            <img src="music.svg" class="invert" alt="">
+                            <div class="info">
+                                <div>song name</div>
+                                <div>song Artist</div>
+                            </div>
+                            <img src="play.svg" class="invert" alt="">
+                        </li> -->
+
+                    </ul>
+                </div>
+
+                <div class="footer ">
+
+                    <div>
+                        <a href="https://www.spotify.com/in-en/legal/" data-encore-id="textLink">
+                            <span data-encore-id="type">Legal</span>
+                        </a>
+                    </div>
+                    <div>
+                        <a href="https://www.spotify.com/in-en/safetyandprivacy/" data-encore-id="textLink">
+                            <span data-encore-id="type">Safety &amp; Privacy Center</span>
+                        </a>
+                    </div>
+                    <div>
+                        <a href="https://www.spotify.com/in-en/legal/privacy-policy/" data-encore-id="textLink">
+                            <span data-encore-id="type">Privacy Policy</span>
+                        </a>
+                    </div>
+                    <div>
+                        <a href="https://www.spotify.com/in-en/legal/cookies-policy/" data-encore-id="textLink">
+                            <span data-encore-id="type">Cookies</span>
+                        </a>
+                    </div>
+                    <div>
+                        <a href="https://www.spotify.com/in-en/legal/privacy-policy/#s3" data-encore-id="textLink">
+                            <span data-encore-id="type">About Ads</span>
+                        </a>
+                    </div>
+                    <div>
+                        <a href="https://www.spotify.com/in-en/accessibility/" data-encore-id="textLink">
+                            <span data-encore-id="type">Accessibility</span>
+                        </a>
+
+                    </div>
+
+                </div>
+
+
+            </div>
+        </div>
+        <div class="right rounded ">
+            <div class="navbar flex bg-grey">
+                <div class="nleft flex">
+                    <div class="nl_svgs flex">
+                        <div class="humburge flex">
+                            <img src="humburge.svg" class="invert h" alt="">
+                        </div>
+                        <div class="arrowb">
+                            <img src="arow2.svg" class=" invert img_w" alt="">
+                            <img src="arow1.svg" class=" invert img_w">
+                        </div>
+
+                    </div>
+                    <!-- <div class="searchBox">
+                    <img src="search.svg" class="invert img_w" alt="">
+                    <input type="text" >
+                </div> -->
+                </div>
+                <div class="nright">
+                    <button class="rounded bg-grey b1"> <b>Sign up</b></button>
+                    <button class=" b2"><b>Log in</b></button>
+                </div>
+
+            </div>
+            <div class="rcontent ">
+                <h3 class="m_heading">Popular artists</h3>
+                <div class="cardscontainer flex">
+                    <div class="card">
+                        <div class="play">
+                            <img src="play.svg" alt="">
+                        </div>
+                        <img src="pritam.webp" class="c-img" alt="">
+                        <div class="text">
+                            <span>Pritam</span>
+                            <p>Artist</p>
+                        </div>
+                    </div>
+                    <div class="card">
+                        <div class="play">
+                            <img src="play.svg" alt="">
+                        </div>
+                        <img src="atif.jpeg" class="c-img" alt="">
+                        <div class="text">
+                            <span>Atif Aslam</span>
+                            <p>Artist</p>
+                        </div>
+
+                    </div>
+                    <div class="card">
+                        <div class="play">
+                            <img src="play.svg" alt="">
+                        </div>
+                        <img src="Shreya-Ghoshal2.jpg" class="c-img" alt="">
+                        <div class="text">
+                            <span>Shreya Ghoshale</span>
+                            <p>Artist</p>
+                        </div>
+
+                    </div>
+                    <div class="card">
+                        <div class="play">
+                            <img src="play.svg" alt="">
+                        </div>
+                        <img src="arman.jpeg" class="c-img" alt="">
+                        <div class="text">
+                            <span>Arman Malik</span>
+                            <p>Artist</p>
+                        </div>
+
+                    </div>
+                    <div class="card">
+                        <div class="play">
+                            <img src="play.svg" alt="">
+                        </div>
+                        <img src="monali.webp" class="c-img" alt="">
+                        <div class="text">
+                            <span>Monali Thakur</span>
+                            <p>Artist</p>
+                        </div>
+
+                    </div>
+                    <div class="card">
+                        <div class="play">
+                            <img src="play.svg" alt="">
+                        </div>
+                        <img src="dharshan.webp" class="c-img" alt="">
+                        <div class="text">
+                            <span>Darshan Raval</span>
+                            <p>Artist</p>
+                        </div>
+
+                    </div>
+
+                </div>
+                <!-- start -->
+                <h3 class="m_heading">Popular albums</h3>
+                <div class="scardsContainer flex">
+                    <div class="card">
+                        <div class="play" id="playlist1">
+                            <img src="play.svg" alt="">
+                        </div>
+                        <div class="inPic">
+                            <img src="pl1.jpeg" class="c-img2" alt="">
+                        </div>
+
+                        <div class="text">
+                            <span>All out 10's hindi</span>
+                            <p id="c_p">Relive the biggest tracks of the..</p>
+                        </div>
+
+                    </div>
+                    <div class="card">
+                        <div class="play">
+                            <img src="play.svg" alt="">
+                        </div>
+                        <div class="inPic">
+                            <img src="pl2.jpeg" class="c-img2" alt="">
+                        </div>
+
+                        <div class="text">
+                            <span>Happy Vibes</span>
+                            <p id="c_p">Bright,sunny,catchy tunes put a..</p>
+                        </div>
+
+                    </div>
+                    <div class="card">
+                        <div class="play">
+                            <img src="play.svg" alt="">
+                        </div>
+                        <div class="inPic">
+                            <img src="pl3.jpeg" class="c-img2" alt="">
+                        </div>
+
+                        <div class="text">
+                            <span>#GRWM Hindi</span>
+                            <p id="c_p">Get raedy becouse you're the main..</p>
+                        </div>
+
+                    </div>
+                    <div class="card">
+                        <div class="play">
+                            <img src="play.svg" alt="">
+                        </div>
+                        <div class="inPic">
+                            <img src="pl5.jpeg" class="c-img2" alt="">
+                        </div>
+
+                        <div class="text">
+                            <span>Making Memories</span>
+                            <p id="c_p">karan Aujila,Ikky</p>
+                        </div>
+
+                    </div>
+                    <div class="card">
+                        <div class="play">
+                            <img src="play.svg" alt="">
+                        </div>
+
+                        <div class="inPic">
+
+                            <img src="vishal.jpg" class="c-img2" alt="">
+                        </div>
+
+
+                        <div class="text">
+                            <span>Fall in Love</span>
+                            <p id="c_p">Vishal Mishra,pritam</p>
+                        </div>
+
+                    </div>
+                    <div class="card">
+                        <div class="play">
+                            <img src="play.svg" alt="">
+                        </div>
+                        <div class="inPic">
+                            <img src="pl6.jpeg" class="c-img2" alt="">
+                        </div>
+
+                        <div class="text">
+                            <span> Romantic songs</span>
+                            <p id="c_p">Arijit Singh, Shreya Ghoshal</p>
+                        </div>
+
+                    </div>
+
+                </div>
+                <!-- //jkhjd -->
+                <h3 class="m_heading" style="margin-top: 4rem;">Popular Songs</h3>
+                <div class="scardsContainer flex">
+
+                    <div class="card">
+                        <div class="play">
+                            <img src="play.svg" id="mainu_lenga" alt="">
+                        </div>
+                        <div class="inPic">
+                            <img src="mainu_lenga.jpg" class="c-img2" alt="">
+                        </div>
+
+                        <div class="text">
+                            <span>Lehanga</span>
+                            <p id="c_p"> Jass Mank</p>
+                        </div>
+
+                    </div>
+                    <div class="card">
+                        <div class="play">
+                            <img src="play.svg" id="sajni" alt="">
+                        </div>
+                        <div class="inPic">
+                            <img src="sajni.png" class="c-img2" alt="">
+                        </div>
+
+                        <div class="text">
+                            <span>O Sajni re..</span>
+                            <p id="c_p">Arijit Singh,Prashant Pandey</p>
+                        </div>
+
+                    </div>
+                    <div class="card">
+                        <div class="play">
+                            <img src="play.svg" id="banikhule" alt="">
+                        </div>
+                        <div class="inPic">
+                            <img src="benikule.jpg" class="c-img2" alt="">
+                        </div>
+
+                        <div class="text">
+                            <span>Beni Khuley</span>
+                            <p id="c_p">Habib Wahid , Muza</p>
+                        </div>
+
+                    </div>
+                    <div class="card">
+                        <div class="play">
+                            <img src="play.svg" id="ashiqui" alt="">
+                        </div>
+                        <div class="inPic">
+                            <img src="ashiqui.jpg" class="c-img2" alt="">
+                        </div>
+
+                        <div class="text">
+                            <span>Ashiqui 2</span>
+                            <p id="c_p"> Mithoon,Ankit Tiwari</p>
+                        </div>
+
+                    </div>
+                    <div class="card">
+                        <div class="play">
+                            <img src="play.svg" id="afreen" alt="">
+                        </div>
+                        <div class="inPic">
+                            <img src="afree.jpg" class="c-img2" alt="">
+                        </div>
+
+
+                        <div class="text">
+                            <span>Afreen Afreen</span>
+                            <p id="c_p">Rahat Fateh Ali Khan & Momina Mustehsan</p>
+                        </div>
+
+                    </div>
+                    <div class="card">
+                        <div class="play">
+                            <img src="play.svg" id="vekamleya" alt="">
+                        </div>
+                        <div class="inPic">
+                            <img src="vekamleya.jpeg" class="c-img2" alt="">
+                        </div>
+
+                        <div class="text">
+                            <span>Ve Kamleya</span>
+                            <p id="c_p">Arijit Singh, Shreya Ghoshal</p>
+                        </div>
+
+                    </div>
+                    <!-- gg -->
+                    <div class="card">
+                        <div class="play">
+                            <img src="play.svg" alt="">
+                        </div>
+                        <div class="inPic">
+                            <img src="ashiqui.jpg" class="c-img2" alt="">
+                        </div>
+
+                        <div class="text">
+                            <span>Ashiqui 2</span>
+                            <p id="c_p"> Mithoon,Ankit Tiwari</p>
+                        </div>
+
+                    </div>
+                    <div class="card">
+                        <div class="play">
+                            <img src="play.svg" alt="">
+                        </div>
+                        <div class="inPic">
+                            <img src="mainu_lenga.jpg" class="c-img2" alt="">
+                        </div>
+
+                        <div class="text">
+                            <span>Lehanga</span>
+                            <p id="c_p"> Jass Mank</p>
+                        </div>
+
+                    </div>
+                    <div class="card">
+                        <div class="play">
+                            <img src="play.svg" alt="">
+                        </div>
+                        <div class="inPic">
+                            <img src="sajni.png" class="c-img2" alt="">
+                        </div>
+
+
+                        <div class="text">
+                            <span>O Sajni re..</span>
+                            <p id="c_p">Arijit Singh,Prashant Pandey</p>
+                        </div>
+
+                    </div>
+                    <div class="card">
+                        <div class="play">
+                            <img src="play.svg" alt="">
+                        </div>
+                        <div class="inPic">
+                            <img src="benikule.jpg" class="c-img2" alt="">
+                        </div>
+
+                        <div class="text">
+                            <span>Beni Khuley</span>
+                            <p id="c_p">Habib Wahid , Muza</p>
+                        </div>
+
+                    </div>
+                    <div class="card">
+                        <div class="play">
+                            <img src="play.svg" alt="">
+                        </div>
+                        <div class="inPic">
+                            <img src="afree.jpg" class="c-img2" alt="">
+                        </div>
+
+                        <div class="text">
+                            <span>Afreen Afreen</span>
+                            <p id="c_p">Rahat Fateh Ali Khan & Momina Mustehsan</p>
+                        </div>
+
+                    </div>
+                    <div class="card">
+                        <div class="play">
+                            <img src="play.svg" alt="">
+                        </div>
+                        <div class="inPic">
+                            <img src="vekamleya.jpeg" class="c-img2" alt="">
+                        </div>
+
+                        <div class="text">
+                            <span>Ve Kamleya</span>
+                            <p id="c_p">Arijit Singh, Shreya Ghoshal</p>
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <div class="playbar flex ">
+                    <div class="seekbar ">
+                        <div class="circle">
+
+                        </div>
+                    </div>
+                    <div class="abovebar ">
+
+
+                        <div class="songinfo" style="width: 277px;">
+
+                        </div>
+                        <div class="songbuttons">
+                            <img width="30" id="previous" src="prevsong.svg" alt="">
+                            <img width="30" id="play" src="play2.svg" alt="">
+                            <img width="30" id="next" src="nextsong.svg" alt="">
+                        </div>
+
+                        <div class="timevol">
+
+                            <div class="songtime">
+
+                            </div>
+                         <div class="volume">
+                            <img width="22" src="volume.svg"  alt="">
+                            <div class="range"  >
+                                <input type="range" name="volume">
+                            </div>
+                         </div>
+                          
+                        </div>
+                    </div>
+
+
+                </div>
+            </div>
+        </div>
+        <audio id="as" src="Aasan_Nahin_Yahan.mp3"></audio>
+        <script src="script.js"></script>
+</body>
+
+</html>
